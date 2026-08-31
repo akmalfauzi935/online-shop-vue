@@ -77,7 +77,7 @@
 
         <tbody>
 
-            @foreach($siswas as $siswa)
+            @foreach($siswa as $siswa)
 
             <tr>
 

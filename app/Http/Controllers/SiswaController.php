@@ -9,9 +9,9 @@ class SiswaController extends Controller
 { 
     public function index() 
     { 
-        $siswas = Siswa::all(); 
+        $siswa = Siswa::all(); 
  
-        return view('siswa.index', compact('siswas')); 
+        return view('siswa.index', compact('siswa')); 
     } 
  
     public function create() 
